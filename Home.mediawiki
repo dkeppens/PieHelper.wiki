@@ -1,0 +1,7 @@
+Welcome to the PieHelper wiki!
+
+How to install : 
+
+- apt-get install git / pacman -S git
+- cd ~
+- git clone  
