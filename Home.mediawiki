@@ -4,7 +4,7 @@ How to install :
 
 - sudo bash
 
-- apt-get install git / pacman -S git 
+- apt-get install git (Debian/Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)
 
 - cd ~ 
 
