@@ -1,6 +1,8 @@
 Welcome to the PieHelper wiki!
 
-How to install : 
+How to install :   
+
+- sudo bash
 
 - apt-get install git / pacman -S git 
 
