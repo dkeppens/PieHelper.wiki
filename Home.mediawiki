@@ -6,7 +6,7 @@ How to install :
 
 - apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)
 
-- cd ~ 
+- cd ''location-where-you-want-to-install-PieHelper'' 
 
 - git clone https://github.com/dkeppens/PieHelper.git
 
