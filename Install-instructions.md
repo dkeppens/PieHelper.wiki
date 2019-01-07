@@ -14,11 +14,9 @@ How to install :
 
 How to configure :     
 
-- cd PieHelper
-
 - su - **user** or login as **user**
 
-- cd PieHelper/scripts 
+- cd **location**/PieHelper/scripts 
 
 - ./confpieh_ph.sh -c
  
