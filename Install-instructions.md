@@ -12,7 +12,9 @@ How to install :
 
 - git clone https://github.com/dkeppens/PieHelper.git 
 
-How to configure :  
+How to configure :     
+
+- cd PieHelper
 
 - su - **user** or login as **user**
 
