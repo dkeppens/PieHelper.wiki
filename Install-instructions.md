@@ -4,7 +4,9 @@ How to install :
 
 - sudo bash
 
-- apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux) 
+- apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)  
+
+- apt-get install ksh
 
 - su - **user** or login as **user**
 
