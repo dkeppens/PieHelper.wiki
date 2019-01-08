@@ -6,7 +6,7 @@ How to install :
 
 - apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)  
 
-- apt-get install ksh
+- apt-get install ksh (Ubuntu/Noobs/Raspbian)/ pacman -S ksh (Archlinux)
 
 - su - **user** or login as **user**
 
