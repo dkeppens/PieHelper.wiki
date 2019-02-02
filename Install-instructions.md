@@ -24,14 +24,16 @@ How to configure :
  
 - **B** if you already configured the OS using raspi-config or some other method
 
-**A**) - ./confoper_ph.sh -p all -i (system will reboot after OS configuration has run)
+**A**) 
+   - ./confoper_ph.sh -p all -i (system will reboot after OS configuration has run)
    - su - **user** or login as **user**
    - cd **location**/PieHelper/scripts
    - ./confpieh_ph.sh -c (system will reboot after initial PieHelper configuration ends)
 
 OR
 
-**B**) - apt-get install ksh (Ubuntu/Noobs/Raspbian)/ pacman -S ksh (Archlinux)
+**B**) 
+   - apt-get install ksh (Ubuntu/Noobs/Raspbian)/ pacman -S ksh (Archlinux)
    - su - **user** or login as **user**   
    - cd **location**/PieHelper/scripts
    - ./confpieh_ph.sh -c (system will reboot after initial PieHelper configuration ends)
