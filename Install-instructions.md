@@ -8,7 +8,7 @@ Where
 - **user** is the account you want to run PieHelper with 
 
   This account can be root or an account with full sudo rights  
-
+***
 
 - sudo bash or switch user to root (su - root)
 
