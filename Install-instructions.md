@@ -10,7 +10,7 @@ How to install :
 
 - cd **location**
 
-- git clone https://github.com/dkeppens/PieHelper.git 
+- git clone https://github.com/dkeppens/PieHelper.git (A subdirectory called 'PieHelper' will be automatically created by git)
 
 How to configure :     
 
