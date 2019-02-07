@@ -34,7 +34,7 @@ How to configure :
    - ./confoper_ph.sh -p all -i (system will reboot after OS configuration has run)
    - login as **user**
    - cd **location**/PieHelper/scripts
-   - ./confpieh_ph.sh -c (system will reboot after initial PieHelper configuration ends)
+   - ./confpieh_ph.sh -c (system will reboot into the PieHelper menu after initial configuration ends)
 
 OR
 
@@ -42,7 +42,7 @@ OR
    - apt-get install ksh (Ubuntu/Noobs/Raspbian)/ pacman -S ksh (Archlinux)
    - su - **user**
    - cd **location**/PieHelper/scripts
-   - ./confpieh_ph.sh -c (system will reboot after initial PieHelper configuration ends)
+   - ./confpieh_ph.sh -c (system will reboot into the PieHelper menu after initial configuration ends)
 
 You can always run/re-run OS configuration after confpieh_ph.sh ended as well from the PieHelper menu or using the cli tool
  
@@ -50,7 +50,8 @@ You can always run/re-run OS configuration after confpieh_ph.sh ended as well fr
  
 Where  
 - **location** is the path where you want to install PieHelper. 
-  A subdirectory called 'PieHelper' will be automatically created by git
+  
+   A subdirectory called 'PieHelper' will be automatically created by git
 - **user** is the account you want to run PieHelper with 
 
   This account can be root or an account with full sudo rights  
