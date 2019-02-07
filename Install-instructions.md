@@ -2,6 +2,12 @@ Welcome to the PieHelper wiki!
 
 How to install :   
 
+Where  
+- **location** is the path where you want to install PieHelper. 
+- **user** is the account you want to run PieHelper with 
+
+  This account can be root or an account with full sudo rights  
+
 - sudo bash or switch user to root (su - root)
 
 - apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)  
@@ -50,8 +56,3 @@ You can always run/re-run OS configuration after confpieh_ph.sh ended as well fr
  
 ***  
  
-Where  
-- **location** is the path where you want to install PieHelper. 
-- **user** is the account you want to run PieHelper with 
-
-  This account can be root or an account with full sudo rights  
