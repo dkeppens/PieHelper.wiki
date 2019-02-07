@@ -46,7 +46,7 @@ OR
    - cd **location**/PieHelper/scripts
    - ./confpieh_ph.sh -c (system will reboot into the PieHelper menu after initial configuration ends)
 
-You can always run/re-run OS configuration after confpieh_ph.sh ended as well from the PieHelper menu or using the cli tool confoper_ph.sh
+You can always run/re-run OS configuration after confpieh_ph.sh ended as well from the PieHelper menu or using the cli tool confoper_ph.sh as root
  
 ***  
  
