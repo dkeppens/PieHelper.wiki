@@ -1,14 +1,15 @@
 Welcome to the PieHelper wiki!
 
-How to install :   
-
 ***
-Where  
+Notes
+
   * **location** is the path where you want to install PieHelper. 
   * **user** is the account you want to run PieHelper with 
 
   This account can be root or an account with full sudo rights  
 ***
+
+How to install :   
 
 - sudo bash or switch user to root (su - root)
 
