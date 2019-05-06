@@ -4,12 +4,14 @@ Welcome to the PieHelper Wiki!
 Notes
 
   * _Italic print_ represents commands to type on the command line
-          - To do so from another networked system, use an application such as 'ssh' 
+
+      - To do so from another networked system, use an application such as 'ssh' 
         ('putty' if on a Windows system) to connect
             OR
       - If local on the RaspBerry, just launch a terminal application for that
   * **location** should always be replaced with the pathname (the full directory path) where you want to install PieHelper. 
   * **user** should always be replaced with the account you want to use to run PieHelper 
+
       - This account can be 'root' or any other account with full sudo rights
       - The default preconfigured account on the system normally always has full sudo rights
         
@@ -19,6 +21,7 @@ Notes
     
       - For more information on 'sudo' : _man sudo_  
   * If you plan to use PieHelper to also configure the OS, you'll need to know the following information before you start :
+
       - The name of the locale you want to use on the system
       - The name of the timezone identifier you want to use on the system
       - The name of the keyboard layout you want to use on the system
