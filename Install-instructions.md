@@ -30,23 +30,15 @@ Important :
 
 How to install :   
 
-- If you have sudo rights : _sudo bash_
-  
-  OR
-  
-  If you are root : Skip this step
-
--       For Ubuntu, Noobs and Raspbian distros : _apt-get install git_ 
-
-        OR
-
-        For ArchLinux : _pacman -S git_
-
-- _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
-
-- _cd **location**_
-
-- _git clone https://github.com/dkeppens/PieHelper.git_ (A subdirectory called 'PieHelper' containing everything will be automatically created)
+  *     -> If you have sudo rights : _sudo bash_
+         OR
+      -> If you are root : Skip this step
+  *     -> For Ubuntu, Noobs and Raspbian distros : _apt-get install git_ 
+         OR
+      -> For ArchLinux : _pacman -S git_
+  * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+  * _cd **location**_
+  * _git clone https://github.com/dkeppens/PieHelper.git_ (A subdirectory called 'PieHelper' containing everything will be automatically created)
 
 ***
 
