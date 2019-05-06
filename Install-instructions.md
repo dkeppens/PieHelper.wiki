@@ -5,7 +5,8 @@ Important :
 
   * This guide assumes the hardware installation of the RaspBerry is already done and that an OS supported by PieHelper is already installed on the SD card
 
-    If not, guides for performing both of these tasks first, can be found online
+       - If not, guides for performing both of these tasks first, can be found online
+       - For more information on supported Operating Systems for PieHelper, please check the 'README.md' file
 
   * _Italic print_ represents commands to type on the command line
 
