@@ -31,9 +31,11 @@ Important :
 How to install :   
 
   *
+
       - If you have sudo rights : _sudo bash_
                 OR
       - If you are root : Skip this step
+
   *
             -> For Ubuntu, Noobs and Raspbian distros : _apt-get install git_
                 OR
