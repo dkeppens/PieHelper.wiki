@@ -84,8 +84,8 @@ Additional remarks :
 
      -> The PieHelper menu
       OR
-     -> By running  _**location**/confoper_ph.sh -p all_ 
-  * _man confoper_ph.sh_ for more information on other options available) as 'root' from the command line
+     -> By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
+  * _man confoper_ph.sh_ for more information on other options available for 'confoper_ph.sh'
  
 ***  
  
