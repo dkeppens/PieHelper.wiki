@@ -14,9 +14,8 @@ Notes
   * **location** should always be replaced with the pathname (the full directory path) where you want to install PieHelper. 
   * **user** should always be replaced with the account you want to use to run PieHelper 
     
-    This account can be 'root' or any other account with full sudo rights
-    
-    The default preconfigured account on the system normally always has full sudo rights
+      - This account can be 'root' or any other account with full sudo rights
+      - The default preconfigured account on the system normally always has full sudo rights
         
         For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
         
