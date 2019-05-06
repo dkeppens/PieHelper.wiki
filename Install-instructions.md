@@ -3,6 +3,10 @@ Welcome to the PieHelper Wiki!
 ***
 Important :
 
+  * This guide assumes the hardware installation of the RaspBerry is already done and that an OS supported by PieHelper is already installed on the SD card
+
+    If not, guides for performing both of these tasks first, can be found online
+
   * _Italic print_ represents commands to type on the command line
 
             -> To do so from another networked system, use an application such as 'ssh' 
