@@ -76,10 +76,9 @@ Additional remarks :
 
   * You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either :
 
-       -> The PieHelper menu
-           OR
-       -> By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
-
+           -> The PieHelper menu
+               OR
+           -> By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
   * _man confoper_ph.sh_ for more information on other options available for 'confoper_ph.sh'
  
 ***  
