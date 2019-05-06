@@ -5,7 +5,8 @@ Notes
 
   * _Italic print_ represents commands to type on the command line
     
-        To do so from another networked system, use an application such as 'ssh' ('putty' on a Windows system) to connect
+        To do so from another networked system, use an application such as 'ssh' 
+        ('putty' on a Windows system) to connect
     
         OR
     
