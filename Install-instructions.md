@@ -1,41 +1,62 @@
-Welcome to the PieHelper wiki!
+Welcome to the PieHelper Wiki!
 
 ***
 Notes
 
-  * **location** is the path where you want to install PieHelper. 
-  * **user** is the account you want to run PieHelper with 
+  * _Italic print_ represents commands to type on the command line
+    To do so from another system, use an application such as 'ssh' ('putty' on a Windows system) to connect
+    Or if local on the RaspBerry, just launch a terminal application for that
+  * **location** should always be replaced with the pathname (the full directory path) where you want to install PieHelper. 
+  * **user** should always be replaced with the account you want to use to run PieHelper 
+    This account can be 'root' or any other account with full sudo rights
+    The default preconfigured account on the system normally always has full sudo rights
+        For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
+        For Archlinux : 'alarm'
+    For more information on 'sudo' : _man sudo_  
 
-  This account can be root or an account with full sudo rights  
 ***
 
 How to install :   
 
-- sudo bash or switch user to root (su - root)
+- If you have sudo rights : _sudo bash_
+  OR
+  If you are root : Skip this step
 
-- apt-get install git (Ubuntu/Noobs/Raspbian)/ pacman -S git (Archlinux)  
+- For Ubuntu, Noobs and Raspbian distros : _apt-get install git_ 
+  OR
+  For ArchLinux : _pacman -S git_
 
-- su - **user** or login as/su to **user**
+- _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
 
-- cd **location**
+- _cd **location**_
 
-- git clone https://github.com/dkeppens/PieHelper.git 
-
-  (A subdirectory called 'PieHelper' will be automatically created by git)
+- _git clone https://github.com/dkeppens/PieHelper.git_ (A subdirectory called 'PieHelper' containing everything will be automatically created)
 
 ***
 
 How to configure :     
 
-- sudo bash or login as/su to root
+- If you have sudo rights : _sudo bash_
+  OR
+  If you are root : skip this step
 
-- cd **location**/PieHelper/scripts
+- _cd **location**/PieHelper/scripts_
 
-- Then either **A** if you wish to configure the OS with PieHelper
-
+- If you have already configured the OS using other tools (i.e. raspi-config,...) or are planning to do so :
+   * For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
      OR
- 
-- **B** if you already configured the OS using raspi-config or some other method
+     For Archlinux : _pacman -S ksh_
+   * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+   * _cd **location**/PieHelper/scripts_
+   * _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
+
+  OR
+
+  If you want to use PieHelper to configure the OS :
+   - _./confoper_ph.sh -p all -i_ (The system will reboot after OS configuration ends)
+   - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+   - _cd **location**/PieHelper/scripts_
+   - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
         You will need the following info when configuring the OS:
                  
@@ -43,19 +64,6 @@ How to configure :
               * Timezone identifier
               * keyboard layout name
               * The hostname to use for the system
-**A**) 
-   - ./confoper_ph.sh -p all -i (system will reboot after OS configuration has run)
-   - login as **user**
-   - cd **location**/PieHelper/scripts
-   - ./confpieh_ph.sh -c (system will reboot into the PieHelper menu after initial configuration ends)
-
-OR
-
-**B**) 
-   - apt-get install ksh (Ubuntu/Noobs/Raspbian)/ pacman -S ksh (Archlinux)
-   - su - **user**
-   - cd **location**/PieHelper/scripts
-   - ./confpieh_ph.sh -c (system will reboot into the PieHelper menu after initial configuration ends)
 
 ***
 
