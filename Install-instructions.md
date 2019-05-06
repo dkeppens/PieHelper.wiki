@@ -56,7 +56,7 @@ How to configure :
 
        -        -> For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
                     OR
-                -> For Archlinux : _pacman -S ksh_
+                -> For Archlinux : __pacman -S ksh__
        - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
        - _cd **location**/PieHelper/scripts_
        - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
