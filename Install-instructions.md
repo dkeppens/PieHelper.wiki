@@ -52,15 +52,21 @@ How to install :
 
 How to configure :     
 
-  *         -> If you have sudo rights : _sudo bash_
-                OR
-            -> If you are root : skip this step
+  * If you have sudo rights : _sudo bash_
+
+      OR
+
+    If you are root : skip this step
+
   * _cd **location**/PieHelper/scripts_
   * If you have already configured the OS using other tools (i.e. raspi-config,...) or are planning to do so :
 
-       -        -> For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
-                    OR
-                -> For Archlinux : __pacman -S ksh__
+       -  For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
+
+             OR
+
+          For Archlinux : __pacman -S ksh__
+
        - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
        - _cd **location**/PieHelper/scripts_
        - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
@@ -80,9 +86,12 @@ Additional remarks :
 
   * You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either :
 
-           -> The PieHelper menu
-               OR
-           -> By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
+       - The PieHelper menu
+
+          OR
+
+       - By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
+
   * _man confoper_ph.sh_ for more information on other options available for 'confoper_ph.sh'
  
 ***  
