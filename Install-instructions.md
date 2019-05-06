@@ -6,7 +6,9 @@ Notes
   * _Italic print_ represents commands to type on the command line
     
     To do so from another networked system, use an application such as 'ssh' ('putty' on a Windows system) to connect
+    
     OR
+    
     If local on the RaspBerry, just launch a terminal application for that
   * **location** should always be replaced with the pathname (the full directory path) where you want to install PieHelper. 
   * **user** should always be replaced with the account you want to use to run PieHelper 
