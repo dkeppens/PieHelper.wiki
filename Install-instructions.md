@@ -33,7 +33,7 @@ How to install :
   *
 
       - If you have sudo rights : _sudo bash_
-                OR
+         OR
       - If you are root : Skip this step
 
   *
