@@ -48,33 +48,27 @@ How to install :
 
 How to configure :     
 
-- If you have sudo rights : _sudo bash_
+  *         -> If you have sudo rights : _sudo bash_
+                OR
+            -> If you are root : skip this step
+  * _cd **location**/PieHelper/scripts_
+  * If you have already configured the OS using other tools (i.e. raspi-config,...) or are planning to do so :
 
-  OR
-
-  If you are root : skip this step
-
-- _cd **location**/PieHelper/scripts_
-
-- If you have already configured the OS using other tools (i.e. raspi-config,...) or are planning to do so :
-
-   *      For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
-
-          OR
-
-          For Archlinux : _pacman -S ksh_
-   * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
-   * _cd **location**/PieHelper/scripts_
-   * _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
+   -        -> For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
+                OR
+            -> For Archlinux : _pacman -S ksh_
+   - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+   - _cd **location**/PieHelper/scripts_
+   - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
   OR
 
   If you want to use PieHelper to configure the OS :
 
-   * _./confoper_ph.sh -p all -i_ (The system will reboot after OS configuration ends)
-   * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
-   * _cd **location**/PieHelper/scripts_
-   * _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
+   - _./confoper_ph.sh -p all -i_ (The system will reboot after OS configuration ends)
+   - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+   - _cd **location**/PieHelper/scripts_
+   - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
 ***
 
