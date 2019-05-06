@@ -80,7 +80,12 @@ How to configure :
 
 Additional remarks :
 
-You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either the PieHelper menu or by running  _**location**/confoper_ph.sh -p all_ (_man confoper_ph.sh_ for more information on other options available) as 'root' from the command line
+  * You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either :
+
+     -> The PieHelper menu
+      OR
+     -> By running  _**location**/confoper_ph.sh -p all_ 
+  * _man confoper_ph.sh_ for more information on other options available) as 'root' from the command line
  
 ***  
  
