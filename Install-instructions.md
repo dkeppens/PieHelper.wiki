@@ -18,7 +18,6 @@ Important :
             -> For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
                 OR
             -> For Archlinux : 'alarm'
-    
       - For more information on 'sudo' : _man sudo_  
   * If you plan to use PieHelper to also configure the OS, you'll need to know the following information before you start :
 
