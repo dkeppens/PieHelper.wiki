@@ -65,7 +65,7 @@ How to configure :
 
              OR
 
-          For Archlinux : __pacman -S ksh__
+          For Archlinux : _pacman -S ksh_
 
        - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
        - _cd **location**/PieHelper/scripts_
