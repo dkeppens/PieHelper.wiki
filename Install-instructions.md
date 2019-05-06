@@ -19,21 +19,32 @@ Notes
         
         For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
         
+        OR
+
         For Archlinux : 'alarm'
     
     For more information on 'sudo' : _man sudo_  
+  * If you plan to use PieHelper to also configure the OS, you'll need to know the following information before you start :
+      - The name of the locale you want to use on the system
+      - The name of the timezone identifier you want to use on the system
+      - The name of the keyboard layout you want to use on the system
+      - The hostname you want to use for the system
 
 ***
 
 How to install :   
 
 - If you have sudo rights : _sudo bash_
+  
   OR
+  
   If you are root : Skip this step
 
-- For Ubuntu, Noobs and Raspbian distros : _apt-get install git_ 
-  OR
-  For ArchLinux : _pacman -S git_
+-       For Ubuntu, Noobs and Raspbian distros : _apt-get install git_ 
+
+        OR
+
+        For ArchLinux : _pacman -S git_
 
 - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
 
@@ -46,15 +57,20 @@ How to install :
 How to configure :     
 
 - If you have sudo rights : _sudo bash_
+
   OR
+
   If you are root : skip this step
 
 - _cd **location**/PieHelper/scripts_
 
 - If you have already configured the OS using other tools (i.e. raspi-config,...) or are planning to do so :
-   * For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
-     OR
-     For Archlinux : _pacman -S ksh_
+
+   *      For Ubuntu, Noobs and Raspbian distros : _apt-get install ksh_ 
+
+          OR
+
+          For Archlinux : _pacman -S ksh_
    * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
    * _cd **location**/PieHelper/scripts_
    * _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
@@ -62,21 +78,17 @@ How to configure :
   OR
 
   If you want to use PieHelper to configure the OS :
-   - _./confoper_ph.sh -p all -i_ (The system will reboot after OS configuration ends)
-   - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
-   - _cd **location**/PieHelper/scripts_
-   - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
-        You will need the following info when configuring the OS:
-                 
-              * locale name
-              * Timezone identifier
-              * keyboard layout name
-              * The hostname to use for the system
+   * _./confoper_ph.sh -p all -i_ (The system will reboot after OS configuration ends)
+   * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+   * _cd **location**/PieHelper/scripts_
+   * _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
 ***
 
-You can always run/re-run OS configuration after confpieh_ph.sh ended as well from the PieHelper menu or using the cli tool confoper_ph.sh as root
+Additional remarks :
+
+You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either the PieHelper menu or by running  _**location**/confoper_ph.sh -p all_ (_man confoper_ph.sh_ for more information on other options available) as 'root' from the command line
  
 ***  
  
