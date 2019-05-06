@@ -16,7 +16,9 @@ Notes
     This account can be 'root' or any other account with full sudo rights
     
     The default preconfigured account on the system normally always has full sudo rights
+        
         For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
+        
         For Archlinux : 'alarm'
     
     For more information on 'sudo' : _man sudo_  
