@@ -82,49 +82,47 @@ How to configure :
 
       OR
 
-  * If you want to use PieHelper to configure the OS :
+  * If you want to use PieHelper to configure the OS and keep using the PI's default user account :
 
-       - If you want to keep using the PI's default user account :
+       - _./confoper_ph.sh -p all -i_
 
-            * _./confoper_ph.sh -p all -i_
+         (When prompted for which user to create, enter the system's default user (see info about default users in introduction above))
 
-              (When prompted for which user to create, enter the system's default user (see info about default users in introduction above))
+         (The system will reboot after OS configuration ends)
 
-              (The system will reboot after OS configuration ends)
+       - login as **user** when the system is back online
+       - _cd **location**/PieHelper/scripts_
+       - _./confpieh_ph.sh -c_
 
-            * login as **user** when the system is back online
-            * _cd **location**/PieHelper/scripts_
-            * _./confpieh_ph.sh -c_
+         (The system will reboot into the PieHelper menu after initial configuration ends)
 
-              (The system will reboot into the PieHelper menu after initial configuration ends)
+         (That's it. You're done !)
 
-              (That's it. You're done !)
+      OR
 
-           OR
+  * If you want to use PieHelper to configure the OS and want to replace the PI's default user account with a new one :
 
-       - If you plan to remove the PI's default user account and add at least one new account :
+       - _./confoper_ph.sh -p user -i_
 
-            * _./confoper_ph.sh -p user -i_
+         (When prompted, enter the new user account you wish to create)
 
-              (When prompted, enter the new user account you wish to create)
+       - _logout_ OR _exit_ OR _init 6_
+       - login as the newly created user account when the login prompt appears
+       - _sudo bash_
+       - _cd **location**/PieHelper/scripts_
+       - _./confoper_ph.sh -p all -i_
 
-            * _logout_ OR _exit_ OR _init 6_
-            * login as the newly created user account when the login prompt appears
-            * _sudo bash_
-            * _cd **location**/PieHelper/scripts_
-            * _./confoper_ph.sh -p all -i_
+         (When prompted for which user to create, reenter the same account you just created or create a second one if desired)
 
-              (When prompted for which user to create, reenter the same account you just created or create a second one if desired)
+         (The system will reboot after OS configuration ends)
 
-              (The system will reboot after OS configuration ends)
+       - login as **user** when the system is back online
+       - _cd **location**/PieHelper/scripts_
+       - _./confpieh_ph.sh -c_
 
-            * login as **user** when the system is back online
-            * _cd **location**/PieHelper/scripts_
-            * _./confpieh_ph.sh -c_
+         (The system will reboot into the PieHelper menu after initial configuration ends)
 
-              (The system will reboot into the PieHelper menu after initial configuration ends)
-
-              (That's it. You're done !)
+         (That's it. You're done !)
 
 ***
 
