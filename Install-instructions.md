@@ -112,7 +112,7 @@ How to configure :
        - _cd **location**/PieHelper/scripts_
        - _./confoper_ph.sh -p all -i_
 
-         (When prompted for which user to create, reenter the same account you just created or create a second one if desired)
+         (When prompted again for which user to create, reenter the same account you just created or create a second one if desired)
 
          (The system will reboot after OS configuration ends)
 
@@ -134,9 +134,9 @@ Additional remarks :
 
           OR
 
-       - By running  _**location**/confoper_ph.sh -p all_  as 'root' from the command line
+       - By running  _**location**/PieHelper/scripts/confoper_ph.sh [parameters]_  as 'root' from the command line
 
-  * _man confoper_ph.sh_ for more information on other options available for 'confoper_ph.sh'
+  * _**location**/PieHelper/scripts/confoper_ph.sh_ to get an overview of all options available for 'confoper_ph.sh'
  
 ***  
  
