@@ -78,7 +78,7 @@ How to configure :
 
       OR
 
-    If you want to use PieHelper to configure the OS :
+  * If you want to use PieHelper to configure the OS :
 
        - If you want to keep using the PI's default user account :
 
