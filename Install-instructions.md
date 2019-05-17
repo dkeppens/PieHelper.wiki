@@ -128,7 +128,7 @@ How to configure :
 
 Additional remarks :
 
-  * You can always run/rerun OS configuration again at a later time from either :
+  * You can always run/rerun from any to all OS configuration functions again at a later time from either :
 
        - The PieHelper menu
 
