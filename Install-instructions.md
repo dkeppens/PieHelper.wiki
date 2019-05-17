@@ -86,7 +86,7 @@ How to configure :
 
        - _./confoper_ph.sh -p all -i_
 
-         (When prompted for which user to create, enter the system's default user (see info about default users in introduction above))
+         (When prompted for which user to create, enter the system's default user (see info about default users in the 'Important' section above))
 
          (The system will reboot after OS configuration ends)
 
