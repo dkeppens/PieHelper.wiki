@@ -84,22 +84,25 @@ How to configure :
 
             * _./confoper_ph.sh -p all -i_
 
-              (The system will reboot after OS configuration ends)
-
               (When prompted for which user to create, enter the system's default user (see above))
 
-        OR
+              (The system will reboot after OS configuration ends)
+
+       OR
 
        - If you plan to remove the PI's account and add at least one new user account :
 
             * _./confoper_ph.sh -p user -i_
+
+              (When prompted, enter the new user account you wish to create)
+
             * _init 6_
-            * login as your created account when the system is back online
+            * login as the newly created user account when the system is back online
             * _sudo bash_
             * _cd **location**/PieHelper/scripts_
             * _./confoper_ph.sh -p all -i_
 
-              (When prompted for which user to create, reenter the same user account or create a second one if desired)
+              (When prompted for which user to create, reenter the same account you just created or create a second one if desired)
 
               (The system will reboot after OS configuration ends)
 
