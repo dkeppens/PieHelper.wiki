@@ -128,7 +128,7 @@ How to configure :
 
 Additional remarks :
 
-  * You can always run/rerun OS configuration after 'confpieh_ph.sh' ends from either :
+  * You can always run/rerun OS configuration again at a later time from either :
 
        - The PieHelper menu
 
@@ -136,7 +136,7 @@ Additional remarks :
 
        - By running  _**location**/PieHelper/scripts/confoper_ph.sh [parameters]_  as 'root' from the command line
 
-  * _**location**/PieHelper/scripts/confoper_ph.sh_ to get an overview of all options available for 'confoper_ph.sh'
+  * _**location**/PieHelper/scripts/confoper_ph.sh_ to get an overview of all parameters available for 'confoper_ph.sh'
  
 ***  
  
