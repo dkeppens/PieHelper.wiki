@@ -90,7 +90,7 @@ How to configure :
 
        OR
 
-       - If you plan to remove the PI's account and add at least one new user account :
+       - If you plan to remove the PI's default user account and add at least one new account :
 
             * _./confoper_ph.sh -p user -i_
 
