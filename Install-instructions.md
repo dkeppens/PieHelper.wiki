@@ -76,6 +76,8 @@ How to configure :
        - _cd **location**/PieHelper/scripts_
        - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
 
+         (Skip ahead to the _su - **user**_ step)
+
       OR
 
   * If you want to use PieHelper to configure the OS :
