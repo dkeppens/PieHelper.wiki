@@ -74,9 +74,11 @@ How to configure :
 
        - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
        - _cd **location**/PieHelper/scripts_
-       - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
+       - _./confpieh_ph.sh -c_
 
-         (Skip ahead to the _su - **user**_ step)
+         (The system will reboot into the PieHelper menu after initial configuration ends)
+
+         (That's it. You're done !)
 
       OR
 
@@ -90,7 +92,15 @@ How to configure :
 
               (The system will reboot after OS configuration ends)
 
-          OR
+            * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+            * _cd **location**/PieHelper/scripts_
+            * _./confpieh_ph.sh -c_
+
+              (The system will reboot into the PieHelper menu after initial configuration ends)
+
+              (That's it. You're done !)
+
+      OR
 
        - If you plan to remove the PI's default user account and add at least one new account :
 
@@ -108,9 +118,13 @@ How to configure :
 
               (The system will reboot after OS configuration ends)
 
-       - _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
-       - _cd **location**/PieHelper/scripts_
-       - _./confpieh_ph.sh -c_ (The system will reboot into the PieHelper menu after initial configuration ends)
+            * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+            * _cd **location**/PieHelper/scripts_
+            * _./confpieh_ph.sh -c_
+
+              (The system will reboot into the PieHelper menu after initial configuration ends)
+
+              (That's it. You're done !)
 
 ***
 
