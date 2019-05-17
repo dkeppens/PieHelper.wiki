@@ -23,7 +23,8 @@ Important :
             -> For Ubuntu, Noobs and Raspbian distros that account is : 'pi'
                 OR
             -> For Archlinux : 'alarm'
-      - For more information on 'sudo' : _man sudo_  
+      - For more information on 'sudo' : _man sudo_
+  * Keep in mind that no matter if Piehelper or any other tool is used for configuration of the OS, keyboard layout may be different from what you're used to as long it hasn't been configured properly using the tool of your choice
   * If you plan to use PieHelper to also configure the OS, you'll need to know the following information before you start :
 
       - The name of the locale you want to use on the system
