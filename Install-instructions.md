@@ -88,7 +88,7 @@ How to configure :
 
               (The system will reboot after OS configuration ends)
 
-       OR
+          OR
 
        - If you plan to remove the PI's default user account and add at least one new account :
 
