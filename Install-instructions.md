@@ -88,11 +88,11 @@ How to configure :
 
             * _./confoper_ph.sh -p all -i_
 
-              (When prompted for which user to create, enter the system's default user (see above))
+              (When prompted for which user to create, enter the system's default user (see info about default users in introduction above))
 
               (The system will reboot after OS configuration ends)
 
-            * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+            * login as **user** when the system is back online
             * _cd **location**/PieHelper/scripts_
             * _./confpieh_ph.sh -c_
 
@@ -100,7 +100,7 @@ How to configure :
 
               (That's it. You're done !)
 
-      OR
+           OR
 
        - If you plan to remove the PI's default user account and add at least one new account :
 
@@ -108,8 +108,8 @@ How to configure :
 
               (When prompted, enter the new user account you wish to create)
 
-            * _init 6_
-            * login as the newly created user account when the system is back online
+            * _logout_ OR _exit_ OR _init 6_
+            * login as the newly created user account when the login prompt appears
             * _sudo bash_
             * _cd **location**/PieHelper/scripts_
             * _./confoper_ph.sh -p all -i_
@@ -118,7 +118,7 @@ How to configure :
 
               (The system will reboot after OS configuration ends)
 
-            * _su - **user**_ (Skip this step if you want to run PieHelper as 'root')
+            * login as **user** when the system is back online
             * _cd **location**/PieHelper/scripts_
             * _./confpieh_ph.sh -c_
 
